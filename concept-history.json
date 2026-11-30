@@ -687,7 +687,15 @@
       "generated": "hf-gguf",
       "model": "wesjos/granite-4.2-3b-HTML-GGUF",
       "hasCustomCode": false
+    },
+    {
+      "title": "Chromatic Hyperion",
+      "date": "2026-11-30T12:08:50.994Z",
+      "technique": "Hyperbolic Reaction-Diffusion",
+      "generated": "hf-gguf",
+      "model": "mradermacher/fdem-4b-GGUF",
+      "hasCustomCode": true
     }
   ],
-  "lastUpdated": "2026-11-29T10:59:06.606Z"
+  "lastUpdated": "2026-11-30T12:08:50.994Z"
 }
