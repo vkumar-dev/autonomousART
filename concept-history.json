@@ -727,7 +727,15 @@
       "generated": "hf-gguf",
       "model": "kjarni-ai/Phi-3.5-mini-instruct",
       "hasCustomCode": false
+    },
+    {
+      "title": "Surreal Vision",
+      "date": "2026-12-06T10:51:32.982Z",
+      "technique": "Reaction-Diffusion Labyrinth",
+      "generated": "hf-gguf",
+      "model": "bedus-creation/keera-qwen-3.5-structure-resposne-001",
+      "hasCustomCode": false
     }
   ],
-  "lastUpdated": "2026-12-05T11:07:54.388Z"
+  "lastUpdated": "2026-12-06T10:51:32.982Z"
 }
