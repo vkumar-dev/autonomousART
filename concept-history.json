@@ -743,7 +743,15 @@
       "generated": "hf-gguf",
       "model": "Atomic-Germ/Qwen3.5-4B-3D-Coder-Q4_0-NPU",
       "hasCustomCode": false
+    },
+    {
+      "title": "[2-4 word surreal art title]",
+      "date": "2026-12-08T13:48:43.744Z",
+      "technique": "[e.g. Neural Wave Harmonics]",
+      "generated": "hf-gguf",
+      "model": "pranil00/ONIX-deepseek-coder-6.7b-base-GGUF",
+      "hasCustomCode": false
     }
   ],
-  "lastUpdated": "2026-12-07T12:02:22.184Z"
+  "lastUpdated": "2026-12-08T13:48:43.746Z"
 }
