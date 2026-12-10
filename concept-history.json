@@ -759,7 +759,15 @@
       "generated": "hf-gguf",
       "model": "Ednygma1986/plainbuild-coder-3b-GGUF",
       "hasCustomCode": true
+    },
+    {
+      "title": "Singularity Bloom in Hyperbolic Lattices or 2-4 wo",
+      "date": "2026-12-10T17:30:53.230Z",
+      "technique": "Particle Singularity Vortex. We can create layered compositi",
+      "generated": "hf-gguf",
+      "model": "banyohavlusu23/nanbeige4.3-3b-coder-GGUF",
+      "hasCustomCode": false
     }
   ],
-  "lastUpdated": "2026-12-09T15:22:35.254Z"
+  "lastUpdated": "2026-12-10T17:30:53.230Z"
 }
