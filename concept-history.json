@@ -791,7 +791,15 @@
       "generated": "hf-gguf",
       "model": "Rustxm/Orion-4B-Reasoning-GGUF",
       "hasCustomCode": false
+    },
+    {
+      "title": "Fractal Echoes of the Void",
+      "date": "2026-12-14T17:57:48.842Z",
+      "technique": "Phyllotaxis Spiral Matrix",
+      "generated": "hf-gguf",
+      "model": "NTRanch/Qwen3-4B-Instruct-2507-Heretic-GGUF",
+      "hasCustomCode": false
     }
   ],
-  "lastUpdated": "2026-12-13T16:39:01.129Z"
+  "lastUpdated": "2026-12-14T17:57:48.842Z"
 }
