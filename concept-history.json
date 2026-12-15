@@ -799,7 +799,15 @@
       "generated": "hf-gguf",
       "model": "NTRanch/Qwen3-4B-Instruct-2507-Heretic-GGUF",
       "hasCustomCode": false
+    },
+    {
+      "title": "Surreal Vision",
+      "date": "2026-12-15T22:03:50.929Z",
+      "technique": "Particle Singularity Vortex",
+      "generated": "hf-gguf",
+      "model": "Ankitgr8/BharatGPT-Instruct-GGUF",
+      "hasCustomCode": false
     }
   ],
-  "lastUpdated": "2026-12-14T17:57:48.842Z"
+  "lastUpdated": "2026-12-15T22:03:50.934Z"
 }
