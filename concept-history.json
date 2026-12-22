@@ -855,7 +855,15 @@
       "generated": "hf-gguf",
       "model": "adnanrp/qwen-2.5-coder-3b-python-gguf",
       "hasCustomCode": true
+    },
+    {
+      "title": "Spiral of Eternal Resonance",
+      "date": "2026-12-22T09:28:52.956Z",
+      "technique": "Cellular Automata Topography",
+      "generated": "hf-gguf",
+      "model": "mayankpandey1/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF",
+      "hasCustomCode": true
     }
   ],
-  "lastUpdated": "2026-12-21T09:30:33.208Z"
+  "lastUpdated": "2026-12-22T09:28:52.959Z"
 }
