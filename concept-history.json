@@ -871,7 +871,15 @@
       "generated": "hf-gguf",
       "model": "ggufvault/Phi-4-mini-instruct-i1-GGUF",
       "hasCustomCode": true
+    },
+    {
+      "title": "Surreal Vision",
+      "date": "2026-12-24T09:12:31.996Z",
+      "technique": "Reaction-Diffusion Labyrinth",
+      "generated": "hf-gguf",
+      "model": "JPQ24/coder-new-granite-3b",
+      "hasCustomCode": true
     }
   ],
-  "lastUpdated": "2026-12-23T09:04:10.699Z"
+  "lastUpdated": "2026-12-24T09:12:31.996Z"
 }
