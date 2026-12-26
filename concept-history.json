@@ -887,7 +887,15 @@
       "generated": "hf-gguf",
       "model": "mradermacher/Lino-01-Qwen3-4B-Instruct-2507-i1-GGUF",
       "hasCustomCode": false
+    },
+    {
+      "title": "Spiral of Sighs",
+      "date": "2026-12-26T08:59:11.724Z",
+      "technique": "Fractal Flame Dynamics",
+      "generated": "hf-gguf",
+      "model": "LCWai/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
+      "hasCustomCode": true
     }
   ],
-  "lastUpdated": "2026-12-25T09:29:51.660Z"
+  "lastUpdated": "2026-12-26T08:59:11.724Z"
 }
